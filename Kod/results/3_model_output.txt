@@ -1,0 +1,44 @@
+﻿
+O'qitish: (39032, 14), holdout: (9758, 14)
+Haqiqiy ma'lumotda o'qitilgan model (TRTR): ROC-AUC 0.933
+GaussianCopula o'qitilmoqda...
+  GaussianCopula: ustun o'xshashligi 0.996, korrelyatsiya 0.978, TSTR ROC-AUC 0.872, DCR nisbati 3.03, aniq nusxa 1.04%
+, 0.7 s
+CTGAN o'qitilmoqda...
+  CTGAN epoxa 10/60: G 1.546  D -0.986
+  CTGAN epoxa 20/60: G 2.183  D -0.650
+  CTGAN epoxa 30/60: G 1.941  D -0.645
+  CTGAN epoxa 40/60: G 1.643  D -0.664
+  CTGAN epoxa 50/60: G 1.143  D -0.730
+  CTGAN epoxa 60/60: G 0.936  D -0.661
+  CTGAN: ustun o'xshashligi 0.937, korrelyatsiya 0.963, TSTR ROC-AUC 0.866, DCR nisbati 2.96, aniq nusxa 2.98%, 1157.3 
+s
+TVAE o'qitilmoqda...
+  TVAE epoxa 10/80: yo'qotish 11.297
+  TVAE epoxa 20/80: yo'qotish 10.998
+  TVAE epoxa 30/80: yo'qotish 10.891
+  TVAE epoxa 40/80: yo'qotish 10.830
+  TVAE epoxa 50/80: yo'qotish 10.776
+  TVAE epoxa 60/80: yo'qotish 10.751
+  TVAE epoxa 70/80: yo'qotish 10.739
+  TVAE epoxa 80/80: yo'qotish 10.687
+  TVAE: ustun o'xshashligi 0.905, korrelyatsiya 0.976, TSTR ROC-AUC 0.858, DCR nisbati 0.26, aniq nusxa 39.25%, 220.1 s
+DP-Marginal o'qitilmoqda...
+  DP-Marginal: ustun o'xshashligi 0.821, korrelyatsiya 0.941, TSTR ROC-AUC 0.491, DCR nisbati 4.01, aniq nusxa 0.00%, 0
+.1 s
+Tayyor.
+
+
+
+=== DP-Marginal takomillashtirildi (kam qiymatli sonli ustunlar qiymat bo'yicha sanaladi) va qayta baholandi: python 3_model/model.py --faqat DP-Marginal ===
+O'qitish: (39032, 14), holdout: (9758, 14)
+Haqiqiy ma'lumotda o'qitilgan model (TRTR): ROC-AUC 0.933
+GaussianCopula: saqlangan sintetik ma'lumot ishlatiladi
+  GaussianCopula: ustun o'xshashligi 0.996, korrelyatsiya 0.978, TSTR ROC-AUC 0.872, DCR nisbati 3.03, aniq nusxa 1.04%, 0.7 s
+CTGAN: saqlangan sintetik ma'lumot ishlatiladi
+  CTGAN: ustun o'xshashligi 0.937, korrelyatsiya 0.963, TSTR ROC-AUC 0.866, DCR nisbati 2.96, aniq nusxa 2.98%, 1157.3 s
+TVAE: saqlangan sintetik ma'lumot ishlatiladi
+  TVAE: ustun o'xshashligi 0.905, korrelyatsiya 0.976, TSTR ROC-AUC 0.858, DCR nisbati 0.26, aniq nusxa 39.25%, 220.1 s
+DP-Marginal o'qitilmoqda...
+  DP-Marginal: ustun o'xshashligi 0.995, korrelyatsiya 0.941, TSTR ROC-AUC 0.530, DCR nisbati 3.54, aniq nusxa 0.45%, 0.1 s
+Tayyor.

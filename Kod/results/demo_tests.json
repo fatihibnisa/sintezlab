@@ -1,0 +1,326 @@
+[
+ {
+  "fayl": "aholi_royxati_namuna.csv",
+  "model": "GaussianCopula",
+  "qatorlar": 3000,
+  "olib_tashlangan": [
+   "shaxs_id"
+  ],
+  "ustun": 0.9857549690452916,
+  "korr": 0.9789995248495901,
+  "metrika": "ROC-AUC",
+  "real": 0.8901616262356633,
+  "synth": 0.8509723974069402,
+  "dcr": 1.7801482154268515,
+  "aniq": 0.0,
+  "soniya": 0.5
+ },
+ {
+  "fayl": "aholi_royxati_namuna.csv",
+  "model": "CTGAN",
+  "qatorlar": 3000,
+  "olib_tashlangan": [
+   "shaxs_id"
+  ],
+  "ustun": 0.7833736628962435,
+  "korr": 0.9432072155371771,
+  "metrika": "ROC-AUC",
+  "real": 0.8901616262356633,
+  "synth": 0.3927796192543487,
+  "dcr": 2.245672431676283,
+  "aniq": 0.0,
+  "soniya": 33.3
+ },
+ {
+  "fayl": "aholi_royxati_namuna.csv",
+  "model": "TVAE",
+  "qatorlar": 3000,
+  "olib_tashlangan": [
+   "shaxs_id"
+  ],
+  "ustun": 0.8528656798398734,
+  "korr": 0.9431547590491292,
+  "metrika": "ROC-AUC",
+  "real": 0.8901616262356633,
+  "synth": 0.8487577366460356,
+  "dcr": 0.3495378754723211,
+  "aniq": 0.0,
+  "soniya": 5.2
+ },
+ {
+  "fayl": "aholi_royxati_namuna.csv",
+  "model": "DP-Marginal",
+  "qatorlar": 3000,
+  "olib_tashlangan": [
+   "shaxs_id"
+  ],
+  "ustun": 0.9564433552110972,
+  "korr": 0.9430601579618613,
+  "metrika": "ROC-AUC",
+  "real": 0.8901616262356633,
+  "synth": 0.3765509958640111,
+  "dcr": 1.986841941421426,
+  "aniq": 0.0,
+  "soniya": 0.5
+ },
+ {
+  "fayl": "bank_mijozlari_namuna.csv",
+  "model": "GaussianCopula",
+  "qatorlar": 3000,
+  "olib_tashlangan": [
+   "mijoz_id"
+  ],
+  "ustun": 0.9889362067407608,
+  "korr": 0.9832003712846414,
+  "metrika": "ROC-AUC",
+  "real": 0.8840686274509804,
+  "synth": 0.7620766488413547,
+  "dcr": 1.4508309047709138,
+  "aniq": 0.0,
+  "soniya": 0.6
+ },
+ {
+  "fayl": "bank_mijozlari_namuna.csv",
+  "model": "CTGAN",
+  "qatorlar": 3000,
+  "olib_tashlangan": [
+   "mijoz_id"
+  ],
+  "ustun": 0.7754099164592523,
+  "korr": 0.9481531156199153,
+  "metrika": "ROC-AUC",
+  "real": 0.8840686274509804,
+  "synth": 0.6094028520499108,
+  "dcr": 1.7704813229979728,
+  "aniq": 0.0,
+  "soniya": 27.3
+ },
+ {
+  "fayl": "bank_mijozlari_namuna.csv",
+  "model": "TVAE",
+  "qatorlar": 3000,
+  "olib_tashlangan": [
+   "mijoz_id"
+  ],
+  "ustun": 0.8546515356875888,
+  "korr": 0.9538694022651083,
+  "metrika": "ROC-AUC",
+  "real": 0.8840686274509804,
+  "synth": 0.8001114081996437,
+  "dcr": 0.3935123861214322,
+  "aniq": 0.0,
+  "soniya": 5.1
+ },
+ {
+  "fayl": "bank_mijozlari_namuna.csv",
+  "model": "DP-Marginal",
+  "qatorlar": 3000,
+  "olib_tashlangan": [
+   "mijoz_id"
+  ],
+  "ustun": 0.9217119856740349,
+  "korr": 0.9563108013635078,
+  "metrika": "ROC-AUC",
+  "real": 0.8840686274509804,
+  "synth": 0.5170454545454546,
+  "dcr": 1.5964985287909443,
+  "aniq": 0.0,
+  "soniya": 0.8
+ },
+ {
+  "fayl": "bemorlar_diabet_namuna.csv",
+  "model": "GaussianCopula",
+  "qatorlar": 3000,
+  "olib_tashlangan": [
+   "encounter_id",
+   "patient_nbr"
+  ],
+  "ustun": 0.9840946872721066,
+  "korr": 0.9859774677365736,
+  "metrika": "Aniqlik",
+  "real": 0.5709624796084829,
+  "synth": 0.5367047308319739,
+  "dcr": 1.0288258250283713,
+  "aniq": 0.0,
+  "soniya": 0.7
+ },
+ {
+  "fayl": "bemorlar_diabet_namuna.csv",
+  "model": "CTGAN",
+  "qatorlar": 3000,
+  "olib_tashlangan": [
+   "encounter_id",
+   "patient_nbr"
+  ],
+  "ustun": 0.8697134943909136,
+  "korr": 0.9620902165250279,
+  "metrika": "Aniqlik",
+  "real": 0.5709624796084829,
+  "synth": 0.5203915171288744,
+  "dcr": 1.1296502197560394,
+  "aniq": 0.0,
+  "soniya": 41.0
+ },
+ {
+  "fayl": "bemorlar_diabet_namuna.csv",
+  "model": "TVAE",
+  "qatorlar": 3000,
+  "olib_tashlangan": [
+   "encounter_id",
+   "patient_nbr"
+  ],
+  "ustun": 0.7400734844605813,
+  "korr": 0.9535209507459015,
+  "metrika": "Aniqlik",
+  "real": 0.5709624796084829,
+  "synth": 0.5546492659053833,
+  "dcr": 0.7320664826682858,
+  "aniq": 0.0,
+  "soniya": 6.8
+ },
+ {
+  "fayl": "bemorlar_diabet_namuna.csv",
+  "model": "DP-Marginal",
+  "qatorlar": 3000,
+  "olib_tashlangan": [
+   "encounter_id",
+   "patient_nbr"
+  ],
+  "ustun": 0.9527301820043754,
+  "korr": 0.9605953734370385,
+  "metrika": "Aniqlik",
+  "real": 0.5709624796084829,
+  "synth": 0.48613376835236544,
+  "dcr": 1.072419616241469,
+  "aniq": 0.0,
+  "soniya": 0.6
+ },
+ {
+  "fayl": "talabalar_baholari.csv",
+  "model": "GaussianCopula",
+  "qatorlar": 649,
+  "olib_tashlangan": [
+   "talaba_id"
+  ],
+  "ustun": 0.9756598890198092,
+  "korr": 0.9789590911185282,
+  "metrika": "R²",
+  "real": 0.7228985095978189,
+  "synth": 0.7381215777452338,
+  "dcr": 1.034876730491685,
+  "aniq": 0.0,
+  "soniya": 0.8
+ },
+ {
+  "fayl": "talabalar_baholari.csv",
+  "model": "CTGAN",
+  "qatorlar": 649,
+  "olib_tashlangan": [
+   "talaba_id"
+  ],
+  "ustun": 0.7968331918844019,
+  "korr": 0.9607383989201067,
+  "metrika": "R²",
+  "real": 0.7228985095978189,
+  "synth": -0.23505723138196144,
+  "dcr": 1.0574633958387856,
+  "aniq": 0.0,
+  "soniya": 10.2
+ },
+ {
+  "fayl": "talabalar_baholari.csv",
+  "model": "TVAE",
+  "qatorlar": 649,
+  "olib_tashlangan": [
+   "talaba_id"
+  ],
+  "ustun": 0.6668528848715561,
+  "korr": 0.9570526962346189,
+  "metrika": "R²",
+  "real": 0.7228985095978189,
+  "synth": 0.6184515964423775,
+  "dcr": 0.7827829211867304,
+  "aniq": 0.0,
+  "soniya": 3.7
+ },
+ {
+  "fayl": "talabalar_baholari.csv",
+  "model": "DP-Marginal",
+  "qatorlar": 649,
+  "olib_tashlangan": [
+   "talaba_id"
+  ],
+  "ustun": 0.9088120395471071,
+  "korr": 0.9596470780801494,
+  "metrika": "R²",
+  "real": 0.7228985095978189,
+  "synth": -0.6057246736890378,
+  "dcr": 1.0567337738514224,
+  "aniq": 0.0,
+  "soniya": 0.5
+ },
+ {
+  "fayl": "telekom_abonentlar_namuna.csv",
+  "model": "GaussianCopula",
+  "qatorlar": 3000,
+  "olib_tashlangan": [
+   "customerID"
+  ],
+  "ustun": 0.9880151794442119,
+  "korr": 0.9743306905469208,
+  "metrika": "ROC-AUC",
+  "real": 0.8126667744804722,
+  "synth": 0.8170534486941051,
+  "dcr": 1.6965727863111566,
+  "aniq": 0.0,
+  "soniya": 0.7
+ },
+ {
+  "fayl": "telekom_abonentlar_namuna.csv",
+  "model": "CTGAN",
+  "qatorlar": 3000,
+  "olib_tashlangan": [
+   "customerID"
+  ],
+  "ustun": 0.9013759460969138,
+  "korr": 0.8862430606268978,
+  "metrika": "ROC-AUC",
+  "real": 0.8126667744804722,
+  "synth": 0.542148459610253,
+  "dcr": 2.1192243259104258,
+  "aniq": 0.0,
+  "soniya": 29.2
+ },
+ {
+  "fayl": "telekom_abonentlar_namuna.csv",
+  "model": "TVAE",
+  "qatorlar": 3000,
+  "olib_tashlangan": [
+   "customerID"
+  ],
+  "ustun": 0.9311801145091467,
+  "korr": 0.9238927268232016,
+  "metrika": "ROC-AUC",
+  "real": 0.8126667744804722,
+  "synth": 0.8162178917010323,
+  "dcr": 0.5548672419874822,
+  "aniq": 0.0,
+  "soniya": 6.0
+ },
+ {
+  "fayl": "telekom_abonentlar_namuna.csv",
+  "model": "DP-Marginal",
+  "qatorlar": 3000,
+  "olib_tashlangan": [
+   "customerID"
+  ],
+  "ustun": 0.9812706954335987,
+  "korr": 0.8832768687651829,
+  "metrika": "ROC-AUC",
+  "real": 0.8126667744804722,
+  "synth": 0.5250195412522572,
+  "dcr": 2.151314666046552,
+  "aniq": 0.0,
+  "soniya": 0.9
+ }
+]

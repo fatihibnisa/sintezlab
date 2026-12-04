@@ -1,0 +1,6 @@
+﻿Boshlang'ich o'lcham: (48842, 15)
+Bo'sh qiymatlar: 6465 {'workclass': 2799, 'occupation': 2809, 'native_country': 857}
+Takrorlar olib tashlandi: 52, qoldi: 48790
+Kam uchraydigan mamlakatlar 'Other' ga birlashtirildi: 17
+O'qitish: 39032, holdout: 9758
+Daromad >50K ulushi: 23.94%

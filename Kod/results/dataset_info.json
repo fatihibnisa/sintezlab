@@ -1,0 +1,11 @@
+{
+  "rows": 48842,
+  "columns": 15,
+  "missing": {
+    "workclass": 2799,
+    "occupation": 2809,
+    "native_country": 857
+  },
+  "rows_with_missing": 3620,
+  "duplicates": 29
+}

@@ -1,0 +1,136 @@
+{
+  "Real": {
+    "utility": {
+      "roc_auc": 0.9331204342513741,
+      "accuracy": 0.8772289403566305
+    }
+  },
+  "GaussianCopula": {
+    "seconds": 0.7,
+    "column_similarity": 0.9964131994261122,
+    "per_column": {
+      "age": 0.9954396392703423,
+      "education_num": 0.9966437794630048,
+      "capital_gain": 0.9987446197991392,
+      "capital_loss": 0.998975199836032,
+      "hours_per_week": 0.9953371592539455,
+      "workclass": 0.9980528796884608,
+      "education": 0.9940305390448863,
+      "marital_status": 0.9968999795039967,
+      "occupation": 0.9931850789096126,
+      "relationship": 0.994133019061283,
+      "race": 0.9989495798319328,
+      "sex": 0.9977454396392703,
+      "native_country": 0.9963107194097152,
+      "income": 0.9953371592539455
+    },
+    "correlation_similarity": 0.9784272728389114,
+    "utility": {
+      "roc_auc": 0.8721892903087083,
+      "accuracy": 0.8185078909612625
+    },
+    "privacy": {
+      "dcr_mean": 0.8285255988064554,
+      "dcr_holdout_mean": 0.273278625917575,
+      "dcr_ratio": 3.0317980267375586,
+      "exact_copies": 0.010376101660176265,
+      "exact_holdout": 0.17903258864521418
+    }
+  },
+  "CTGAN": {
+    "seconds": 1157.3,
+    "column_similarity": 0.9366344098615056,
+    "per_column": {
+      "age": 0.9611088337774134,
+      "education_num": 0.935642549702808,
+      "capital_gain": 0.9286739085878254,
+      "capital_loss": 0.9536534125845461,
+      "hours_per_week": 0.9823734371797499,
+      "workclass": 0.9609807337569174,
+      "education": 0.9358475097356016,
+      "marital_status": 0.8969307235089158,
+      "occupation": 0.8996464439434311,
+      "relationship": 0.9263424882147981,
+      "race": 0.9639526542324247,
+      "sex": 0.955703012912482,
+      "native_country": 0.8845562615290018,
+      "income": 0.9274697683951629
+    },
+    "correlation_similarity": 0.962637705096113,
+    "utility": {
+      "roc_auc": 0.8662274008132063,
+      "accuracy": 0.8284484525517524
+    },
+    "privacy": {
+      "dcr_mean": 0.8087493443131226,
+      "dcr_holdout_mean": 0.273278625917575,
+      "dcr_ratio": 2.959431392036689,
+      "exact_copies": 0.029796064767370362,
+      "exact_holdout": 0.17903258864521418
+    }
+  },
+  "TVAE": {
+    "seconds": 220.1,
+    "column_similarity": 0.9053725148596025,
+    "per_column": {
+      "age": 0.8698247591719614,
+      "education_num": 0.9660022545603607,
+      "capital_gain": 0.9266243082598893,
+      "capital_loss": 0.9535509325681493,
+      "hours_per_week": 0.8733346997335519,
+      "workclass": 0.8091565894650543,
+      "education": 0.8942406230784997,
+      "marital_status": 0.9331830293092847,
+      "occupation": 0.7626562820250051,
+      "relationship": 0.9475558516089363,
+      "race": 0.8891934822709572,
+      "sex": 0.9880098380815742,
+      "native_country": 0.917913506866161,
+      "income": 0.9439690510350482
+    },
+    "correlation_similarity": 0.9763624917931698,
+    "utility": {
+      "roc_auc": 0.858300987807444,
+      "accuracy": 0.8102070096331215
+    },
+    "privacy": {
+      "dcr_mean": 0.0715090717582246,
+      "dcr_holdout_mean": 0.273278625917575,
+      "dcr_ratio": 0.2616709284091352,
+      "exact_copies": 0.3925497028079524,
+      "exact_holdout": 0.17903258864521418
+    }
+  },
+  "DP-Marginal": {
+    "seconds": 0.1,
+    "column_similarity": 0.9953444792551167,
+    "per_column": {
+      "age": 0.994389219102275,
+      "education_num": 0.9960801393728222,
+      "capital_gain": 0.9940305390448863,
+      "capital_loss": 0.989265218282435,
+      "hours_per_week": 0.9939792990366879,
+      "workclass": 0.9957214593154334,
+      "education": 0.995029719204755,
+      "marital_status": 0.9942354990776798,
+      "occupation": 0.9933644189383071,
+      "relationship": 0.9978735396597663,
+      "race": 0.9979760196761631,
+      "sex": 0.998847099815536,
+      "native_country": 0.9944148391063742,
+      "income": 0.999615699938512
+    },
+    "correlation_similarity": 0.940678534835789,
+    "utility": {
+      "roc_auc": 0.5301173874966316,
+      "accuracy": 0.759581881533101
+    },
+    "privacy": {
+      "dcr_mean": 0.9683593572937175,
+      "dcr_holdout_mean": 0.273278625917575,
+      "dcr_ratio": 3.5434873621832006,
+      "exact_copies": 0.004457880713260914,
+      "exact_holdout": 0.17903258864521418
+    }
+  }
+}

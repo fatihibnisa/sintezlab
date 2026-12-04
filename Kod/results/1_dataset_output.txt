@@ -1,0 +1,25 @@
+﻿Yuklanmoqda: https://archive.ics.uci.edu/static/public/2/adult.zip
+=== Umumiy ma'lumot ===
+Qatorlar (kishilar): 48842  Ustunlar: 15
+Fayl hajmi: 5.7 MB
+
+=== Bo'sh qiymatlar ('?' bilan yozilgan) ===
+workclass         2799
+occupation        2809
+native_country     857
+'?' bor qatorlar: 3620
+To'liq takrorlangan qatorlar: 29
+Daromad yozuvlari: {'<=50K': 24720, '<=50K.': 12435, '>50K': 7841, '>50K.': 3846}
+
+=== Sonli ustunlar ===
+           age  education_num  capital_gain  capital_loss  hours_per_week
+count  48842.0        48842.0       48842.0       48842.0         48842.0
+mean      38.6           10.1        1079.1          87.5            40.4
+std       13.7            2.6        7452.0         403.0            12.4
+min       17.0            1.0           0.0           0.0             1.0
+25%       28.0            9.0           0.0           0.0            40.0
+50%       37.0           10.0           0.0           0.0            40.0
+75%       48.0           12.0           0.0           0.0            45.0
+max       90.0           16.0       99999.0        4356.0            99.0
+
+Grafiklar saqlandi: Visual\Rasmlar\1_Dataset
