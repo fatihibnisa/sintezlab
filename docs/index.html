@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<script src="demo.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SintezLab — maxfiylikni saqlovchi sintetik ma'lumotlar</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237c4dff' stroke-width='2'%3E%3Cpath d='M12 2.5l8 3.2v6.1c0 4.9-3.4 8.4-8 9.7-4.6-1.3-8-4.8-8-9.7V5.7z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="static/style.css?v=8">
+</head>
+<body>
+<div class="app">
+  <aside>
+    <div class="brand"><div class="logo"><i data-i="logo" data-s="22"></i></div><div><b>SintezLab</b><small>Sintetik ma'lumotlar studiyasi</small></div></div>
+    <nav class="menu" id="menu">
+      <a data-p="0"><i data-i="grid"></i><span>Boshqaruv paneli<small>Tadqiqot natijalari</small></span></a>
+      <a data-p="1"><i data-i="sparkles"></i><span>Sintetik yaratish<small>Jadval → nusxa → hisobot</small></span></a>
+      <a data-p="2"><i data-i="clock"></i><span>Tarix<small>Yaratilgan nusxalar</small></span><em id="histCount">0</em></a>
+      <a data-p="3"><i data-i="book"></i><span>Usullar va mezonlar<small>Qanday ishlaydi</small></span></a>
+    </nav>
+    <div class="auto-card">
+      <div class="row"><i data-i="folder"></i><b>Avtomatik rejim</b><span class="pulse"></span></div>
+      <p>CSV faylni <code>Kod/data/yangi</code> papkasiga tashlang — 10 soniyada sintetik nusxasi tayyor bo'ladi.</p>
+      <div class="auto-stat"><span id="autoQueue">Navbat: 0</span><span id="autoLast">—</span></div>
+    </div>
+    <div class="foot">Ma'lumotlar hech qayerga yuborilmaydi</div>
+  </aside>
+
+  <main>
+    <header class="top">
+      <div class="ttl"><h1 id="title"></h1><p id="subtitle"></p></div>
+      <div class="top-r">
+        <span class="status" id="status"><span class="dot"></span>Server faol</span>
+        <button class="btn primary sm" id="newBtn"><i data-i="sparkles"></i>Yangi nusxa</button>
+      </div>
+    </header>
+
+    <!-- 1. Boshqaruv paneli -->
+    <section class="page" id="p0">
+      <div class="kpis" id="kpis"></div>
+      <div class="dash">
+        <div class="card">
+          <div class="card-h"><div><h3>Sintetik ma'lumot sifati</h3><p class="sub">Uch mezon bo'yicha — 1 ga yaqin bo'lsa yaxshi</p></div>
+            <div class="legend"><span><b style="background:#7c4dff"></b>Ustunlar</span><span><b style="background:#ec407a"></b>Bog'liqlik</span><span><b style="background:#26a69a"></b>Foydalilik</span></div></div>
+          <div class="chart" id="cQuality"></div>
+        </div>
+        <div class="card">
+          <div class="card-h"><div><h3>Maxfiylik darajasi</h3><p class="sub">DCR nisbati: ≥ 1 — yozuvlar ko'chirilmagan</p></div><span class="muted-i"><i data-i="shield"></i></span></div>
+          <div class="chart" id="cPrivacy"></div>
+        </div>
+        <div class="card">
+          <div class="card-h"><div><h3>Modellar natijalari</h3><p class="sub">UCI Adult · 39 032 o'qitish va 9 758 nazorat yozuvi</p></div></div>
+          <div class="scroll"><table id="tMetrics"></table></div>
+        </div>
+        <div class="card">
+          <div class="card-h"><div><h3>So'nggi nusxalar</h3><p class="sub" id="liveSub">Har 10 soniyada yangilanadi</p></div><span class="live">jonli</span></div>
+          <div class="scroll"><table id="tLive"></table></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Sintetik yaratish -->
+    <section class="page" id="p1">
+      <div class="stepper" id="stepper">
+        <div class="st" data-s="0"><span>1</span>Jadval tanlash</div><div class="ln"></div>
+        <div class="st" data-s="1"><span>2</span>Tekshirish va sozlash</div><div class="ln"></div>
+        <div class="st" data-s="2"><span>3</span>Sintez va hisobot</div>
+      </div>
+      <div class="gen">
+        <div class="side">
+          <div class="card">
+            <h3 class="h-ic"><i data-i="database"></i>Ma'lumot manbasi</h3>
+            <div class="drop" id="drop"><div class="drop-ic"><i data-i="upload" data-s="26"></i></div><b>CSV faylni shu yerga tashlang</b><span>yoki bosib kompyuterdan tanlang</span><input type="file" id="file" accept=".csv,.txt" hidden></div>
+            <div class="or"><span>yoki namuna jadval</span></div>
+            <div class="demo" id="demo"></div>
+          </div>
+          <div class="card">
+            <h3 class="h-ic"><i data-i="cpu"></i>Generativ model</h3>
+            <div class="models" id="models"></div>
+            <div id="epsBox" class="hidden">
+              <label class="f">Maxfiylik budjeti ε <b id="epsV">1,0</b></label>
+              <input type="range" id="eps" min="0.1" max="10" step="0.1" value="1">
+              <div class="range-l"><span>Kuchli himoya</span><span>Yuqori aniqlik</span></div>
+            </div>
+            <label class="f">Sintetik qatorlar soni <b id="rowsV">asl hajmda</b></label>
+            <div class="seg" id="rowsSeg"><button data-r="0" class="on">Asl</button><button data-r="1000">1 000</button><button data-r="5000">5 000</button><button data-r="10000">10 000</button><button data-r="x2">2×</button></div>
+            <input type="number" id="rows" value="0" min="0" max="50000" placeholder="yoki aniq sonni yozing (50 000 gacha)">
+            <label class="f">Maqsad ustuni <b id="targetKind"></b></label>
+            <select id="target"><option value="">— tanlanmagan —</option></select>
+            <p class="hint"><i data-i="info" data-s="14"></i><span>Maqsad ustuni tanlansa, sintetik ma'lumotda o'qitilgan model haqiqiy ma'lumotda tekshiriladi: 2 qiymatli ustun uchun ROC-AUC, ko'p qiymatli uchun aniqlik, sonli ustun uchun R².</span></p>
+            <button class="btn primary wide" id="go" disabled><i data-i="sparkles"></i>Sintetik nusxa yaratish</button>
+          </div>
+        </div>
+        <div class="res" id="res"></div>
+      </div>
+    </section>
+
+    <!-- 3. Tarix -->
+    <section class="page" id="p2">
+      <div class="card grow">
+        <div class="card-h"><div><h3>Yaratilgan sintetik nusxalar</h3><p class="sub" id="histSub"></p></div>
+          <div class="chips" id="histFilter"></div></div>
+        <div class="scroll"><table id="tHist"></table></div>
+      </div>
+    </section>
+
+    <!-- 4. Usullar -->
+    <section class="page" id="p3">
+      <div class="card">
+        <h3>Tizim qanday ishlaydi</h3>
+        <div class="flow" id="flow"></div>
+      </div>
+      <h2 class="sec">Generativ modellar</h2>
+      <div class="mcards" id="mcards"></div>
+      <h2 class="sec">Baholash mezonlari</h2>
+      <div class="crit" id="crit"></div>
+      <div class="card tip-card"><span class="tip-ic"><i data-i="target" data-s="22"></i></span><div><b>Qaysi modelni tanlash kerak?</b>
+        <p>Ko'pchilik holatda <b>Gauss kopulasi</b> eng yaxshi tanlov: tez, aniq va xavfsiz. Murakkab bog'liqliklarga ega katta jadvallar (10 mingdan ko'p qator) uchun <b>CTGAN</b> ni sinab ko'ring. Ma'lumot juda maxfiy bo'lsa (tibbiy, moliyaviy) va faqat ustunlar statistikasi kerak bo'lsa — <b>DP-Marginal</b>. <b>TVAE</b> dan foydalansangiz, hisobotdagi maxfiylik bahosini albatta tekshiring: u yozuvlarni yodlab olishga moyil.</p></div></div>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+<script src="static/icons.js?v=8"></script>
+<script src="static/charts.js?v=8"></script>
+<script src="static/app.js?v=8"></script>
+</body>
+</html>
